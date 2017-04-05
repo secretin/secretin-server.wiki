@@ -1,6 +1,6 @@
 You'll need a redis server and a couchdb server as databases.
 
-Install nodejs (we try to follow the current version so don't use default package) -> https://nodejs.org/
+Install nodejs (we try to follow the current version so don't use your default distrib package manager) -> https://nodejs.org/
 
 On your server, create a service user : `adduser --system --shell /bin/bash --disabled-password --home /home/secretin secretin`
 
