@@ -1,10 +1,10 @@
 You'll need a redis server and a couchdb server as databases.
 
-Install nodejs -> https://nodejs.org/
+Install nodejs (we try to follow the current version so don't use default package) -> https://nodejs.org/
 
 On your server, create a service user : `adduser --system --shell /bin/bash --disabled-password --home /home/secretin secretin`
 
-Download the last release https://github.com/secretin/secretin-server/releases and extract the tar.gz
+Download the last release (dist.tar.gz) https://github.com/secretin/secretin-server/releases and extract the tar.gz
 
 `cd dist && npm install --production`
 
